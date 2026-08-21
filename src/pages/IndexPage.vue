@@ -8,7 +8,7 @@
     >
       <q-input
         filled
-        label="Your name *"
+        label="Your name (ชื่อ-สกุล)*"
         hint="Name and surname"
         v-model="name"
       />
@@ -16,7 +16,7 @@
       <q-input
         filled
         type="number"
-        label="Your age *"
+        label="Your age(อายุ) *"
         v-model="age"
       />
 
