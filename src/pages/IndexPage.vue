@@ -21,7 +21,7 @@
       />
 
       <q-toggle
-        label="I accept the license and terms"
+        label="I accept the license and terms(我接受许可和条款语言)"
         v-model="accept"
       />
 
